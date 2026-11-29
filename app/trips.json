@@ -1,0 +1,152 @@
+[
+  {
+    "id": "chiang-mai",
+    "city": "Chiang Mai",
+    "country": "Thailand",
+    "title": "Serve in the hills of Chiang Mai",
+    "mission_type": "Community outreach",
+    "start_date": "2027-02-06",
+    "end_date": "2027-02-13",
+    "price": 790,
+    "family_friendly": true,
+    "description": "Partner with local churches in northern Thailand through children’s activities, community visits and shared meals.",
+    "image": "photo-1528181304800-259b08848526",
+    "child_age_bands": [
+      "5-9",
+      "9-12",
+      "12-18"
+    ]
+  },
+  {
+    "id": "singapore-food-distribution",
+    "city": "Singapore",
+    "country": "Singapore",
+    "title": "Pack and distribute food in Singapore",
+    "mission_type": "Community outreach",
+    "start_date": "2027-02-20",
+    "end_date": "2027-02-20",
+    "price": 0,
+    "family_friendly": true,
+    "description": "Serve alongside a local church team to pack grocery bundles and support a neighbourhood collection point. Children can sort items and prepare encouragement cards with a parent or guardian, while older participants can help with packing and distribution.",
+    "image": "photo-1593113598332-cd288d649433",
+    "child_age_bands": [
+      "5-9",
+      "9-12",
+      "12-18"
+    ]
+  },
+  {
+    "id": "cebu",
+    "city": "Cebu",
+    "country": "Philippines",
+    "title": "Build alongside Cebu communities",
+    "mission_type": "Service projects",
+    "start_date": "2027-03-13",
+    "end_date": "2027-03-19",
+    "price": 650,
+    "family_friendly": true,
+    "description": "Join local volunteers on practical service projects and spend time with the families who shape the community.",
+    "image": "photo-1518509562904-e7ef99cdcc86",
+    "child_age_bands": [
+      "9-12",
+      "12-18"
+    ]
+  },
+  {
+    "id": "singapore-service",
+    "city": "Singapore",
+    "country": "Singapore",
+    "title": "Serve together in Singapore",
+    "mission_type": "Community outreach",
+    "start_date": "2027-03-20",
+    "end_date": "2027-03-21",
+    "price": 65,
+    "family_friendly": true,
+    "description": "Take part in a family service weekend with supervised activities, community care, and opportunities for children and teens to help alongside their parents.",
+    "image": "photo-1525625293386-3f8f99389edd",
+    "child_age_bands": [
+      "5-9",
+      "9-12",
+      "12-18"
+    ]
+  },
+  {
+    "id": "siem-reap",
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "title": "Learn and serve in Siem Reap",
+    "mission_type": "Youth ministry",
+    "start_date": "2027-04-10",
+    "end_date": "2027-04-18",
+    "price": 940,
+    "family_friendly": false,
+    "description": "Support locally led youth programmes through creative activities, mentoring and time for shared reflection.",
+    "image": "photo-1563492065599-3520f775eeed",
+    "child_age_bands": []
+  },
+  {
+    "id": "bali",
+    "city": "Bali",
+    "country": "Indonesia",
+    "title": "Care for creation in Bali",
+    "mission_type": "Creation care",
+    "start_date": "2027-05-15",
+    "end_date": "2027-05-21",
+    "price": 810,
+    "family_friendly": true,
+    "description": "Work alongside local partners on coastal stewardship and church-led community activities.",
+    "image": "photo-1537996194471-e657df975ab4",
+    "child_age_bands": [
+      "5-9",
+      "9-12"
+    ]
+  },
+  {
+    "id": "kathmandu",
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "title": "Walk alongside churches in Nepal",
+    "mission_type": "Community outreach",
+    "start_date": "2027-06-12",
+    "end_date": "2027-06-21",
+    "price": 1250,
+    "family_friendly": false,
+    "description": "Spend time with local congregations, help with community-led projects and learn from their ministry.",
+    "image": "photo-1544735716-392fe2489ffa",
+    "child_age_bands": []
+  },
+  {
+    "id": "da-nang",
+    "city": "Da Nang",
+    "country": "Vietnam",
+    "title": "Serve and connect in Da Nang",
+    "mission_type": "Youth ministry",
+    "start_date": "2027-07-10",
+    "end_date": "2027-07-16",
+    "price": 720,
+    "family_friendly": true,
+    "description": "Help local partners lead games and creative workshops for young people, with time for team prayer and reflection.",
+    "image": "photo-1559592413-7cec4d0cae2b",
+    "child_age_bands": [
+      "12-18"
+    ]
+  },
+  {
+    "id": "singapore-christmas-caroling",
+    "city": "Singapore",
+    "country": "Singapore",
+    "title": "Sing Christmas carols in Singapore",
+    "mission_type": "Community outreach",
+    "start_date": "2027-12-18",
+    "end_date": "2027-12-18",
+    "price": 0,
+    "family_friendly": true,
+    "description": "Join a local church team for a short rehearsal and an afternoon of Christmas caroling at a community venue. Children can sing with their family or help make greeting cards. Printed lyrics are provided, and no choir experience is needed.",
+    "image": "photo-1512389142860-9c449e58a543",
+    "child_age_bands": [
+      "5-9",
+      "9-12",
+      "12-18"
+    ]
+  }
+]

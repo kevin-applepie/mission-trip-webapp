@@ -1,0 +1,17 @@
+.env*
+!.env.example
+*.env
+*.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+supabase/.temp/
+supabase/.branches/
+supabase/migrations/20261128000000_selah.sql
